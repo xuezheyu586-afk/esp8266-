@@ -352,7 +352,7 @@ bool ESP8266_BuildAP ( char * pSSID, char * pPassWord, ENUM_AP_PsdMode_TypeDef e
 bool ESP8266_Enable_MultipleId ( FunctionalState enumEnUnvarnishTx )
 {
 	
-	return ESP8266_Cmd ( "AT+CIPMUX=%d", "OK", 0, 500 );
+	return ESP8266_Cmd ( enumEnUnvarnishTx == ENABLE ? "AT+CIPMUX=1" : "AT+CIPMUX=0", "OK", 0, 500 );
 	
 }
 

@@ -1,0 +1,14 @@
+/firmware/HARDWARE/ESP8266/wifi_config.h
+__pycache__/
+*.py[cod]
+**/Objects/
+**/OBJ/
+**/Listings/
+*.uvguix.*
+*.uvoptx
+*.axf
+*.hex
+*.map
+*.o
+*.d
+*.crf

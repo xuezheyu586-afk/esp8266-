@@ -19,7 +19,7 @@
 
 **********************BEGIN***********************/
 
-uint8_t flag;
+volatile uint8_t flag;
 
 int main(void)
 { 
